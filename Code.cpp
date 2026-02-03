@@ -337,7 +337,7 @@ const string VETERAN_PARAGRAPHS[] = {
 };
 
 int main(){
-    srand(time(0));
+    srand(time(0));// Gets the seed from the current time
     int choice;
     bool exitprogram = false;
     string username;
